@@ -1,3 +1,4 @@
 Requests==2.31.0
 streamlit==1.32.2
 streamlit_lottie==0.0.5
+pyarrow==16.1.0
