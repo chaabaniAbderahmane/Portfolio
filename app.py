@@ -30,7 +30,7 @@ free_palestine_animation = load_lottieurl("https://lottie.host/fda36b03-39df-46b
 st.set_page_config(page_title=PAGE_TITLE, page_icon=PAGE_ICON)
 
 SOCIAL_MEDIA = {
-    "LinkedIn": "https://www.linkedin.com/in/abderahmane-chabani-964858201",
+    "LinkedIn": "https://www.linkedin.com/in/abdou-ch",
     "GitHub": "https://github.com/chaabaniAbderahmane?tab=repositories",
     "Twitter": "https://x.com/chabani_abdou",
 }
@@ -93,7 +93,7 @@ st.markdown("<div style='margin-bottom: 80px;'></div>", unsafe_allow_html=True)
 st.markdown(
     """
     <div style="text-align: center; margin-bottom: 20px;">
-        <a href="https://israel-massacres.com/" target="_blank" style="font-size: 1.5em; color: red; text-decoration: none; font-weight: bold;">Israel Massacres</a>
+        <a href="https://www.freepressunlimited.org/en/dossiers/genocide-gaza" target="_blank" style="font-size: 1.5em; color: red; text-decoration: none; font-weight: bold;">Israel Massacres</a>
     </div>
     """,
     unsafe_allow_html=True
